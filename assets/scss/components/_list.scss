@@ -1,0 +1,17 @@
+// list
+
+.l-list {
+  width: 856px;
+  margin: 0 auto 48px;
+  padding-bottom: 36px;
+  border-bottom: 1px solid $c-neutral-lighten;
+}
+.l-list .title {
+  font-weight: $f-w-bold;
+  font-size: $f-s-large;
+  line-height: 1.2;
+  margin-bottom: 24px;
+}
+.l-list .list-item {
+  margin-bottom: 12px;
+}

@@ -1,0 +1,23 @@
+// header
+
+.banner {
+  background-image: url("../images/hero.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  line-height: 1.2;
+  padding: 151px 0;
+  margin-bottom: 64px;
+  &-title {
+    color: $c-secondary;
+    font-size: 40px;
+    font-weight: $f-w-bold;
+    margin-bottom: 16px;
+  }
+  &-subtitle {
+    color: $c-secondary;
+    font-size: 28px;
+    font-weight: $f-w-bold;
+  }
+}
